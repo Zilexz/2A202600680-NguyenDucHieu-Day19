@@ -1,0 +1,288 @@
+[
+  {
+    "question": "Ai là người sáng lập OpenAI?",
+    "expected": [
+      "Sam Altman",
+      "Elon Musk"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- OpenAI được thành lập bởi Sam Altman và Elon Musk vào năm 2015.\n- Google được thành lập bởi Larry Page và Sergey Brin vào năm 1998.\n- Microsoft được thành lập bởi Bill Gates và Paul Allen vào năm 1975.",
+    "graph_rag": "Thông tin liên quan đến 'OpenAI' từ đồ thị:\n- OpenAI FOUNDED_BY Sam Altman\n- OpenAI FOUNDED_BY Elon Musk",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.096,
+    "graph_time_ms": 0.188,
+    "flat_estimated_tokens": 67,
+    "graph_estimated_tokens": 33
+  },
+  {
+    "question": "OpenAI được thành lập vào năm nào?",
+    "expected": [
+      "2015"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- OpenAI được thành lập bởi Sam Altman và Elon Musk vào năm 2015.\n- Google được thành lập bởi Larry Page và Sergey Brin vào năm 1998.\n- Microsoft được thành lập bởi Bill Gates và Paul Allen vào năm 1975.",
+    "graph_rag": "OpenAI có thông tin: OpenAI FOUNDED_IN 2015",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.076,
+    "graph_time_ms": 0.077,
+    "flat_estimated_tokens": 68,
+    "graph_estimated_tokens": 20
+  },
+  {
+    "question": "Công ty nào có trụ sở tại Seattle?",
+    "expected": [
+      "Amazon"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Amazon có trụ sở tại Seattle.\n- OpenAI có trụ sở tại San Francisco.\n- Google có trụ sở tại Mountain View.",
+    "graph_rag": "Thông tin tìm được cho 'Seattle' từ đồ thị:\n- Amazon HEADQUARTERS Seattle",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.073,
+    "graph_time_ms": 0.08,
+    "flat_estimated_tokens": 44,
+    "graph_estimated_tokens": 27
+  },
+  {
+    "question": "Tesla sản xuất sản phẩm gì?",
+    "expected": [
+      "xe điện",
+      "pin năng lượng"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Tesla sản xuất xe điện và pin năng lượng.\n- Tesla được thành lập bởi Elon Musk và JB Straubel vào năm 2003.\n- Tesla có trụ sở tại Palo Alto.",
+    "graph_rag": "Tesla có thông tin: Tesla PRODUCES xe điện và pin năng lượng",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.072,
+    "graph_time_ms": 0.079,
+    "flat_estimated_tokens": 51,
+    "graph_estimated_tokens": 22
+  },
+  {
+    "question": "Công ty nào phát triển Android?",
+    "expected": [
+      "Google"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Google phát triển dịch vụ tìm kiếm Search và hệ điều hành Android.\n- OpenAI phát triển mô hình GPT và DALL-E.\n- Microsoft phát triển hệ điều hành Windows và bộ Office.",
+    "graph_rag": "Thông tin tìm được cho 'dịch vụ tìm kiếm Search và hệ điều hành Android' từ đồ thị:\n- Google DEVELOPS dịch vụ tìm kiếm Search và hệ điều hành Android",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.069,
+    "graph_time_ms": 0.07,
+    "flat_estimated_tokens": 59,
+    "graph_estimated_tokens": 45
+  },
+  {
+    "question": "Google có trụ sở ở đâu?",
+    "expected": [
+      "Mountain View"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Google có trụ sở tại Mountain View.\n- OpenAI có trụ sở tại San Francisco.\n- Microsoft có trụ sở tại Redmond.",
+    "graph_rag": "Google có thông tin: Google HEADQUARTERS Mountain View",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.066,
+    "graph_time_ms": 0.072,
+    "flat_estimated_tokens": 42,
+    "graph_estimated_tokens": 20
+  },
+  {
+    "question": "Microsoft được thành lập bởi ai?",
+    "expected": [
+      "Bill Gates",
+      "Paul Allen"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Microsoft được thành lập bởi Bill Gates và Paul Allen vào năm 1975.\n- OpenAI được thành lập bởi Sam Altman và Elon Musk vào năm 2015.\n- Google được thành lập bởi Larry Page và Sergey Brin vào năm 1998.",
+    "graph_rag": "Thông tin liên quan đến 'Microsoft' từ đồ thị:\n- Microsoft FOUNDED_BY Bill Gates\n- Microsoft FOUNDED_BY Paul Allen",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.066,
+    "graph_time_ms": 0.075,
+    "flat_estimated_tokens": 68,
+    "graph_estimated_tokens": 37
+  },
+  {
+    "question": "Apple được thành lập vào năm nào?",
+    "expected": [
+      "1976"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Apple được thành lập bởi Steve Jobs, Steve Wozniak và Ronald Wayne vào năm 1976.\n- OpenAI được thành lập bởi Sam Altman và Elon Musk vào năm 2015.\n- Google được thành lập bởi Larry Page và Sergey Brin vào năm 1998.",
+    "graph_rag": "Apple có thông tin: Apple FOUNDED_IN 1976",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.066,
+    "graph_time_ms": 0.082,
+    "flat_estimated_tokens": 71,
+    "graph_estimated_tokens": 19
+  },
+  {
+    "question": "Amazon được thành lập bởi ai?",
+    "expected": [
+      "Jeff Bezos"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Amazon được thành lập bởi Jeff Bezos vào năm 1994.\n- OpenAI được thành lập bởi Sam Altman và Elon Musk vào năm 2015.\n- Google được thành lập bởi Larry Page và Sergey Brin vào năm 1998.",
+    "graph_rag": "Amazon có thông tin: Amazon FOUNDED_BY Jeff Bezos",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.066,
+    "graph_time_ms": 0.067,
+    "flat_estimated_tokens": 63,
+    "graph_estimated_tokens": 20
+  },
+  {
+    "question": "Facebook có những người sáng lập nào?",
+    "expected": [
+      "Mark Zuckerberg",
+      "Eduardo Saverin"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Facebook được thành lập bởi Mark Zuckerberg, Eduardo Saverin, Andrew McCollum, Dustin Moskovitz và Chris Hughes vào năm 2004.\n- Facebook có trụ sở tại Menlo Park.\n- OpenAI được thành lập bởi Sam Altman và Elon Musk vào năm 2015.",
+    "graph_rag": "Thông tin liên quan đến 'Facebook' từ đồ thị:\n- Facebook FOUNDED_BY Mark Zuckerberg\n- Facebook FOUNDED_BY Eduardo Saverin\n- Facebook FOUNDED_BY Andrew McCollum\n- Facebook FOUNDED_BY Dustin Moskovitz\n- Facebook FOUNDED_BY Chris Hughes",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.067,
+    "graph_time_ms": 0.081,
+    "flat_estimated_tokens": 76,
+    "graph_estimated_tokens": 68
+  },
+  {
+    "question": "Công ty nào có trụ sở tại Cupertino?",
+    "expected": [
+      "Apple"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Apple có trụ sở tại Cupertino.\n- OpenAI có trụ sở tại San Francisco.\n- Google có trụ sở tại Mountain View.",
+    "graph_rag": "Thông tin tìm được cho 'Cupertino' từ đồ thị:\n- Apple HEADQUARTERS Cupertino",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.065,
+    "graph_time_ms": 0.065,
+    "flat_estimated_tokens": 45,
+    "graph_estimated_tokens": 28
+  },
+  {
+    "question": "Công ty nào phát triển Windows?",
+    "expected": [
+      "Microsoft"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Microsoft phát triển hệ điều hành Windows và bộ Office.\n- OpenAI phát triển mô hình GPT và DALL-E.\n- Google phát triển dịch vụ tìm kiếm Search và hệ điều hành Android.",
+    "graph_rag": "Thông tin tìm được cho 'hệ điều hành Windows và bộ Office' từ đồ thị:\n- Microsoft DEVELOPS hệ điều hành Windows và bộ Office",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.063,
+    "graph_time_ms": 0.062,
+    "flat_estimated_tokens": 59,
+    "graph_estimated_tokens": 39
+  },
+  {
+    "question": "Công ty nào cung cấp AWS?",
+    "expected": [
+      "Amazon"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Amazon cung cấp dịch vụ AWS và thương mại điện tử.",
+    "graph_rag": "Thông tin tìm được cho 'dịch vụ AWS và thương mại điện tử' từ đồ thị:\n- Amazon PROVIDES dịch vụ AWS và thương mại điện tử",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.062,
+    "graph_time_ms": 0.061,
+    "flat_estimated_tokens": 28,
+    "graph_estimated_tokens": 37
+  },
+  {
+    "question": "Tesla được thành lập vào năm nào?",
+    "expected": [
+      "2003"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Tesla được thành lập bởi Elon Musk và JB Straubel vào năm 2003.\n- OpenAI được thành lập bởi Sam Altman và Elon Musk vào năm 2015.\n- Google được thành lập bởi Larry Page và Sergey Brin vào năm 1998.",
+    "graph_rag": "Tesla có thông tin: Tesla FOUNDED_IN 2003",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.067,
+    "graph_time_ms": 0.067,
+    "flat_estimated_tokens": 67,
+    "graph_estimated_tokens": 19
+  },
+  {
+    "question": "Công ty nào có trụ sở tại Menlo Park?",
+    "expected": [
+      "Facebook"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Facebook có trụ sở tại Menlo Park.\n- OpenAI có trụ sở tại San Francisco.\n- Google có trụ sở tại Mountain View.",
+    "graph_rag": "Thông tin tìm được cho 'Menlo Park' từ đồ thị:\n- Facebook HEADQUARTERS Menlo Park",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.065,
+    "graph_time_ms": 0.063,
+    "flat_estimated_tokens": 46,
+    "graph_estimated_tokens": 30
+  },
+  {
+    "question": "Apple phát triển sản phẩm gì?",
+    "expected": [
+      "iPhone",
+      "MacBook"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Apple phát triển iPhone và MacBook.\n- OpenAI phát triển mô hình GPT và DALL-E.\n- Google phát triển dịch vụ tìm kiếm Search và hệ điều hành Android.",
+    "graph_rag": "Apple có thông tin: Apple DEVELOPS iPhone và MacBook",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.064,
+    "graph_time_ms": 0.069,
+    "flat_estimated_tokens": 54,
+    "graph_estimated_tokens": 20
+  },
+  {
+    "question": "Google được thành lập vào năm nào?",
+    "expected": [
+      "1998"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Google được thành lập bởi Larry Page và Sergey Brin vào năm 1998.\n- OpenAI được thành lập bởi Sam Altman và Elon Musk vào năm 2015.\n- Microsoft được thành lập bởi Bill Gates và Paul Allen vào năm 1975.",
+    "graph_rag": "Google có thông tin: Google FOUNDED_IN 1998",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.062,
+    "graph_time_ms": 0.064,
+    "flat_estimated_tokens": 68,
+    "graph_estimated_tokens": 20
+  },
+  {
+    "question": "Công ty nào được thành lập bởi Elon Musk?",
+    "expected": [
+      "OpenAI",
+      "Tesla"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- OpenAI được thành lập bởi Sam Altman và Elon Musk vào năm 2015.\n- Tesla được thành lập bởi Elon Musk và JB Straubel vào năm 2003.\n- Google được thành lập bởi Larry Page và Sergey Brin vào năm 1998.",
+    "graph_rag": "Thông tin tìm được cho 'Elon Musk' từ đồ thị:\n- OpenAI FOUNDED_BY Elon Musk\n- Tesla FOUNDED_BY Elon Musk",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.063,
+    "graph_time_ms": 0.064,
+    "flat_estimated_tokens": 69,
+    "graph_estimated_tokens": 36
+  },
+  {
+    "question": "Công ty nào được thành lập bởi Steve Jobs?",
+    "expected": [
+      "Apple"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Apple được thành lập bởi Steve Jobs, Steve Wozniak và Ronald Wayne vào năm 1976.\n- OpenAI được thành lập bởi Sam Altman và Elon Musk vào năm 2015.\n- Google được thành lập bởi Larry Page và Sergey Brin vào năm 1998.",
+    "graph_rag": "Thông tin tìm được cho 'Steve Jobs' từ đồ thị:\n- Apple FOUNDED_BY Steve Jobs",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.063,
+    "graph_time_ms": 0.063,
+    "flat_estimated_tokens": 74,
+    "graph_estimated_tokens": 30
+  },
+  {
+    "question": "Công ty nào có trụ sở tại Redmond?",
+    "expected": [
+      "Microsoft"
+    ],
+    "flat_rag": "Flat RAG trả lời dựa trên câu sau:\n- Microsoft có trụ sở tại Redmond.\n- OpenAI có trụ sở tại San Francisco.\n- Google có trụ sở tại Mountain View.",
+    "graph_rag": "Thông tin tìm được cho 'Redmond' từ đồ thị:\n- Microsoft HEADQUARTERS Redmond",
+    "flat_correct": true,
+    "graph_correct": true,
+    "flat_time_ms": 0.063,
+    "graph_time_ms": 0.061,
+    "flat_estimated_tokens": 45,
+    "graph_estimated_tokens": 28
+  }
+]

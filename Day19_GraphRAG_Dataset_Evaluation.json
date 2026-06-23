@@ -1,0 +1,182 @@
+[
+  {
+    "question": "US electric vehicle sector sentiment analysis",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- Evaluating electric vehicle market growth across U.S. cities ... (https://theicct.org/publication/evaluating-electric-vehicle-market-growth-across-u-s-cities/)\n- EVO Report 2024 | BloombergNEF | Bloomberg Finance LP (https://about.bnef.com/electric-vehicle-outlook/)\n- EV Sales Growth Slows; Market Leader Tesla Stalls - Cox ... (https://www.coxautoinc.com/market-insights/q1-2024-ev-sales/)\n- China's EV sector to test offshore markets after Zeekr's strong US IPO (https://www.ft.com/content/c738e26c-ce5b-409c-86b2-39336f893ddc)\n- EV is the New Dot Com (https://hir.harvard.edu/ev-is-the-new-dot-com/)",
+    "graph_rag": "Tài liệu: U.S. Electric Vehicle Investments Have Grown to $188 Billion ...\nLink: https://www.edf.org/media/us-electric-vehicle-investments-have-grown-188-billion-almost-200000-jobs-new-report\nQuery: US electric vehicle sector sentiment analysis\nSnippet: Mar 12, 2024 ... ... EV sector in the report one year ago to ... EDF also just released a separate analysis, Recent EV manufacturing investments in the U.S. ...",
+    "flat_time_ms": 147.761,
+    "graph_time_ms": 4.391,
+    "flat_estimated_tokens": 173,
+    "graph_estimated_tokens": 115
+  },
+  {
+    "question": "Financial performance of US electric vehicle companies",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- NVIDIA Announces Financial Results for First Quarter Fiscal 2025 ... (https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025)\n- Polestar releases third quarter 2023 financial results | Polestar (https://investors.polestar.com/news-releases/news-release-details/polestar-releases-third-quarter-2023-financial-results)\n- VinFast Reports Unaudited Third Quarter 2024 Financial Results (https://www.prnewswire.com/news-releases/vinfast-reports-unaudited-third-quarter-2024-financial-results-302316608.html)\n- ZEEKR Reports First Quarter 2024 Unaudited Financial Results ... (https://ir.zeekrlife.com/2024-06-11-ZEEKR-Reports-First-Quarter-2024-Unaudited-Financial-Results)\n- Trends in the electric vehicle industry – Global EV Outlook 2024 ... (https://www.iea.org/reports/global-ev-outlook-2024/trends-in-the-electric-vehicle-industry)",
+    "graph_rag": "Tài liệu: NVIDIA Announces Financial Results for First Quarter Fiscal 2025 ...\nLink: https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025\nQuery: Financial performance of US electric vehicle companies\nSnippet: May 22, 2024 ... Revealed U.S. and China electric vehicle makers Lucid and IM Motors ... company's historical financial performance. The presentation of ...",
+    "flat_time_ms": 145.588,
+    "graph_time_ms": 4.018,
+    "flat_estimated_tokens": 244,
+    "graph_estimated_tokens": 117
+  },
+  {
+    "question": "Investor sentiment towards electric vehicle sector in the US",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- U.S. Automobile Dealer Sentiment Index: As Market Uncertainty ... (https://www.coxautoinc.com/news/q2-2024-cadsi/)\n- China's EV sector to test offshore markets after Zeekr's strong US IPO (https://www.ft.com/content/c738e26c-ce5b-409c-86b2-39336f893ddc)\n- U.S. Automobile Dealer Sentiment Stumbles in Q3 as Political ... (https://www.coxautoinc.com/news/q3-2024-cadsi/)\n- EV is the New Dot Com (https://hir.harvard.edu/ev-is-the-new-dot-com/)\n- US-China tensions: are EVs next in the firing line? - Economist ... (https://www.eiu.com/n/us-china-tensions-are-evs-next-in-the-firing-line/)",
+    "graph_rag": "Tài liệu: China's EV sector to test offshore markets after Zeekr's strong US IPO\nLink: https://www.ft.com/content/c738e26c-ce5b-409c-86b2-39336f893ddc\nQuery: Investor sentiment towards electric vehicle sector in the US\nSnippet: May 11, 2024 ... ... US by a Chinese company since 2021. In a sign of improving investor sentiment towards Chinese-linked stocks, the Hangzhou-based premium car ...",
+    "flat_time_ms": 148.752,
+    "graph_time_ms": 4.839,
+    "flat_estimated_tokens": 172,
+    "graph_estimated_tokens": 113
+  },
+  {
+    "question": "EV sales growth and market share",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- VinFast Reports Unaudited Third Quarter 2024 Financial Results (https://www.prnewswire.com/news-releases/vinfast-reports-unaudited-third-quarter-2024-financial-results-302316608.html)\n- Trends in the electric vehicle industry – Global EV Outlook 2024 ... (https://www.iea.org/reports/global-ev-outlook-2024/trends-in-the-electric-vehicle-industry)\n- Full Year Results and Annual Report 2023 | Mercedes-Benz Group ... (https://group.mercedes-benz.com/investors/reports-news/annual-reports/2023/)\n- Electric vehicles - IEA (https://www.iea.org/energy-system/transport/electric-vehicles)\n- EV Sales Growth Slows; Market Leader Tesla Stalls - Cox ... (https://www.coxautoinc.com/market-insights/q1-2024-ev-sales/)",
+    "graph_rag": "Tài liệu: EV Sales Growth Slows; Market Leader Tesla Stalls - Cox ...\nLink: https://www.coxautoinc.com/market-insights/q1-2024-ev-sales/\nQuery: US electric vehicle sector sentiment analysis\nSnippet: Apr 11, 2024 ... Electric vehicle (EV) sales growth in the US continues to slow, according to sales data analyzed by Kelley Blue Book.",
+    "flat_time_ms": 145.313,
+    "graph_time_ms": 4.224,
+    "flat_estimated_tokens": 196,
+    "graph_estimated_tokens": 92
+  },
+  {
+    "question": "Electric vehicle policy and regulations in the US",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- Evaluating electric vehicle market growth across U.S. cities ... (https://theicct.org/publication/evaluating-electric-vehicle-market-growth-across-u-s-cities/)\n- Electric vehicles - IEA (https://www.iea.org/energy-system/transport/electric-vehicles)\n- Nikola Corporation Reports First Quarter 2023 Results (https://www.nikolamotor.com/nikola-corporation-reports-first-quarter-2023-results)\n- EV is the New Dot Com (https://hir.harvard.edu/ev-is-the-new-dot-com/)\n- US-China tensions: are EVs next in the firing line? - Economist ... (https://www.eiu.com/n/us-china-tensions-are-evs-next-in-the-firing-line/)",
+    "graph_rag": "Các tài liệu liên quan đến 'policy':\n- US-China tensions: are EVs next in the firing line? - Economist ... (https://www.eiu.com/n/us-china-tensions-are-evs-next-in-the-firing-line/)",
+    "flat_time_ms": 145.092,
+    "graph_time_ms": 4.086,
+    "flat_estimated_tokens": 175,
+    "graph_estimated_tokens": 58
+  },
+  {
+    "question": "Tesla sales performance in the electric vehicle market",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- Trends in the electric vehicle industry – Global EV Outlook 2024 ... (https://www.iea.org/reports/global-ev-outlook-2024/trends-in-the-electric-vehicle-industry)\n- Charging Forward: Exploring Opportunities in Electric Vehicle ... (https://kraneshares.com/charging-forward-exploring-opportunities-in-electric-vehicle-stocks-amidst-market-fluctuations/)\n- Electric vehicle trends | Deloitte Insights (https://www2.deloitte.com/us/en/insights/focus/future-of-mobility/electric-vehicle-trends-2030.html)\n- Understanding Consumer Attitudes Towards Electric Vehicles (https://www.kantar.com/inspiration/research-services/understanding-consumer-attitudes-towards-electric-vehicles-pf)\n- US-China Relations in the Biden-Era: A Timeline - China Briefing ... (https://www.china-briefing.com/news/us-china-relations-in-the-biden-era-a-timeline/)",
+    "graph_rag": "Tài liệu: EV Sales Growth Slows; Market Leader Tesla Stalls - Cox ...\nLink: https://www.coxautoinc.com/market-insights/q1-2024-ev-sales/\nQuery: US electric vehicle sector sentiment analysis\nSnippet: Apr 11, 2024 ... Electric vehicle (EV) sales growth in the US continues to slow, according to sales data analyzed by Kelley Blue Book.",
+    "flat_time_ms": 145.665,
+    "graph_time_ms": 4.476,
+    "flat_estimated_tokens": 233,
+    "graph_estimated_tokens": 97
+  },
+  {
+    "question": "Lucid Motors financial results and market outlook",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- NVIDIA Announces Financial Results for First Quarter Fiscal 2025 ... (https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025)\n- Trends in the electric vehicle industry – Global EV Outlook 2024 ... (https://www.iea.org/reports/global-ev-outlook-2024/trends-in-the-electric-vehicle-industry)\n- REE Automotive Announces Fourth Quarter 2021 Financial Results ... (https://ree.auto/press-release/ree-automotive-announces-fourth-quarter-2021-financial-results/)\n- Electric vehicle trends | Deloitte Insights (https://www2.deloitte.com/us/en/insights/focus/future-of-mobility/electric-vehicle-trends-2030.html)\n- How Innovative Is China in the Electric Vehicle and Battery Industries? (https://itif.org/publications/2024/07/29/how-innovative-is-china-in-the-electric-vehicle-and-battery-industries/)",
+    "graph_rag": "Tài liệu: NVIDIA Announces Financial Results for First Quarter Fiscal 2025 ...\nLink: https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025\nQuery: Financial performance of US electric vehicle companies\nSnippet: May 22, 2024 ... Revealed U.S. and China electric vehicle makers Lucid and IM Motors ... company's historical financial performance. The presentation of ...",
+    "flat_time_ms": 147.836,
+    "graph_time_ms": 4.982,
+    "flat_estimated_tokens": 232,
+    "graph_estimated_tokens": 116
+  },
+  {
+    "question": "Rivian quarterly financial performance",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- NVIDIA Announces Financial Results for First Quarter Fiscal 2025 ... (https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025)\n- Polestar releases third quarter 2023 financial results | Polestar (https://investors.polestar.com/news-releases/news-release-details/polestar-releases-third-quarter-2023-financial-results)\n- VinFast Reports Unaudited Third Quarter 2024 Financial Results (https://www.prnewswire.com/news-releases/vinfast-reports-unaudited-third-quarter-2024-financial-results-302316608.html)\n- ZEEKR Reports First Quarter 2024 Unaudited Financial Results ... (https://ir.zeekrlife.com/2024-06-11-ZEEKR-Reports-First-Quarter-2024-Unaudited-Financial-Results)\n- Charging Forward: Exploring Opportunities in Electric Vehicle ... (https://kraneshares.com/charging-forward-exploring-opportunities-in-electric-vehicle-stocks-amidst-market-fluctuations/)",
+    "graph_rag": "Tài liệu: NVIDIA Announces Financial Results for First Quarter Fiscal 2025 ...\nLink: https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025\nQuery: Financial performance of US electric vehicle companies\nSnippet: May 22, 2024 ... Revealed U.S. and China electric vehicle makers Lucid and IM Motors ... company's historical financial performance. The presentation of ...",
+    "flat_time_ms": 151.458,
+    "graph_time_ms": 4.529,
+    "flat_estimated_tokens": 246,
+    "graph_estimated_tokens": 113
+  },
+  {
+    "question": "Polestar electric vehicle financial results",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- Polestar releases third quarter 2023 financial results | Polestar (https://investors.polestar.com/news-releases/news-release-details/polestar-releases-third-quarter-2023-financial-results)\n- NVIDIA Announces Financial Results for First Quarter Fiscal 2025 ... (https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025)\n- VinFast Reports Unaudited Third Quarter 2024 Financial Results (https://www.prnewswire.com/news-releases/vinfast-reports-unaudited-third-quarter-2024-financial-results-302316608.html)\n- ZEEKR Reports First Quarter 2024 Unaudited Financial Results ... (https://ir.zeekrlife.com/2024-06-11-ZEEKR-Reports-First-Quarter-2024-Unaudited-Financial-Results)\n- Trends in the electric vehicle industry – Global EV Outlook 2024 ... (https://www.iea.org/reports/global-ev-outlook-2024/trends-in-the-electric-vehicle-industry)",
+    "graph_rag": "Tài liệu: Polestar releases third quarter 2023 financial results | Polestar\nLink: https://investors.polestar.com/news-releases/news-release-details/polestar-releases-third-quarter-2023-financial-results\nQuery: Financial performance of US electric vehicle companies\nSnippet: Nov 8, 2023 ... Polestar Automotive Holding UK PLC (“Polestar” or the “Company,” Nasdaq: PSNY), the Swedish electric performance car brand, reports its ...",
+    "flat_time_ms": 150.607,
+    "graph_time_ms": 4.063,
+    "flat_estimated_tokens": 241,
+    "graph_estimated_tokens": 118
+  },
+  {
+    "question": "VinFast financial results electric vehicle market",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- VinFast Reports Unaudited Third Quarter 2024 Financial Results (https://www.prnewswire.com/news-releases/vinfast-reports-unaudited-third-quarter-2024-financial-results-302316608.html)\n- NVIDIA Announces Financial Results for First Quarter Fiscal 2025 ... (https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025)\n- Polestar releases third quarter 2023 financial results | Polestar (https://investors.polestar.com/news-releases/news-release-details/polestar-releases-third-quarter-2023-financial-results)\n- ZEEKR Reports First Quarter 2024 Unaudited Financial Results ... (https://ir.zeekrlife.com/2024-06-11-ZEEKR-Reports-First-Quarter-2024-Unaudited-Financial-Results)\n- Trends in the electric vehicle industry – Global EV Outlook 2024 ... (https://www.iea.org/reports/global-ev-outlook-2024/trends-in-the-electric-vehicle-industry)",
+    "graph_rag": "Tài liệu: VinFast Reports Unaudited Third Quarter 2024 Financial Results\nLink: https://www.prnewswire.com/news-releases/vinfast-reports-unaudited-third-quarter-2024-financial-results-302316608.html\nQuery: Financial performance of US electric vehicle companies\nSnippet: Nov 26, 2024 ... PRNewswire/ -- VinFast Auto Ltd. (\"VinFast\" or the \"Company\") (Nasdaq: VFS), a pure-play electric vehicle (\"EV\") manufacturer with the ...",
+    "flat_time_ms": 152.225,
+    "graph_time_ms": 4.258,
+    "flat_estimated_tokens": 242,
+    "graph_estimated_tokens": 118
+  },
+  {
+    "question": "Zeekr electric vehicle IPO and financial results",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- ZEEKR Reports First Quarter 2024 Unaudited Financial Results ... (https://ir.zeekrlife.com/2024-06-11-ZEEKR-Reports-First-Quarter-2024-Unaudited-Financial-Results)\n- China's EV sector to test offshore markets after Zeekr's strong US IPO (https://www.ft.com/content/c738e26c-ce5b-409c-86b2-39336f893ddc)\n- EV is the New Dot Com (https://hir.harvard.edu/ev-is-the-new-dot-com/)\n- US-China Relations in the Biden-Era: A Timeline - China Briefing ... (https://www.china-briefing.com/news/us-china-relations-in-the-biden-era-a-timeline/)\n- NVIDIA Announces Financial Results for First Quarter Fiscal 2025 ... (https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025)",
+    "graph_rag": "Tài liệu: ZEEKR Reports First Quarter 2024 Unaudited Financial Results ...\nLink: https://ir.zeekrlife.com/2024-06-11-ZEEKR-Reports-First-Quarter-2024-Unaudited-Financial-Results\nQuery: Financial performance of US electric vehicle companies\nSnippet: Jun 11, 2024 ... ... electric vehicle market segment priced over RMB200,000 in China. ... Revenues from vehicle sales were RMB8,174.1 million (US$1,132.1 ...",
+    "flat_time_ms": 148.228,
+    "graph_time_ms": 4.727,
+    "flat_estimated_tokens": 199,
+    "graph_estimated_tokens": 114
+  },
+  {
+    "question": "US dealer sentiment electric vehicle market",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- U.S. Automobile Dealer Sentiment Index: As Market Uncertainty ... (https://www.coxautoinc.com/news/q2-2024-cadsi/)\n- U.S. Automobile Dealer Sentiment Stumbles in Q3 as Political ... (https://www.coxautoinc.com/news/q3-2024-cadsi/)\n- U.S. auto dealers report weak market sentiment amid economic ... (https://www.cbtnews.com/u-s-auto-dealers-report-weak-market-sentiment-amid-economic-political-challenges/)\n- U.S. Automobile Dealer Sentiment Index: As Market Uncertainty ... (https://www.coxautoinc.com/news/q2-2024-cadsi/)\n- Evaluating electric vehicle market growth across U.S. cities ... (https://theicct.org/publication/evaluating-electric-vehicle-market-growth-across-u-s-cities/)",
+    "graph_rag": "Tài liệu: U.S. Automobile Dealer Sentiment Index: As Market Uncertainty ...\nLink: https://www.coxautoinc.com/news/q2-2024-cadsi/\nQuery: Investor sentiment towards electric vehicle sector in the US\nSnippet: Jun 10, 2024 ... The latest Cox Automotive Dealer Sentiment Index (CADSI) remained stable from Q1 to Q2 2024 despite dealer uncertainty in the market and economy.",
+    "flat_time_ms": 149.133,
+    "graph_time_ms": 3.911,
+    "flat_estimated_tokens": 192,
+    "graph_estimated_tokens": 103
+  },
+  {
+    "question": "Global EV Outlook 2024 market trends",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- EVO Report 2024 | BloombergNEF | Bloomberg Finance LP (https://about.bnef.com/electric-vehicle-outlook/)\n- Trends in the electric vehicle industry – Global EV Outlook 2024 ... (https://www.iea.org/reports/global-ev-outlook-2024/trends-in-the-electric-vehicle-industry)\n- Electric vehicles - IEA (https://www.iea.org/energy-system/transport/electric-vehicles)\n- Charging Forward: Exploring Opportunities in Electric Vehicle ... (https://kraneshares.com/charging-forward-exploring-opportunities-in-electric-vehicle-stocks-amidst-market-fluctuations/)\n- Electric vehicle trends | Deloitte Insights (https://www2.deloitte.com/us/en/insights/focus/future-of-mobility/electric-vehicle-trends-2030.html)",
+    "graph_rag": "Tài liệu: Multi-Asset Mid-Year Outlook: Global Growth Picture Supports Risk ...\nLink: https://www.alliancebernstein.com/corporate/en/insights/investment-insights/multi-asset-mid-year-outlook-global-growth-picture-supports-risk-assets.html\nQuery: Electric vehicle financial sentiment comparison between US and global market\nSnippet: Jul 25, 2024 ... ... economic outlook is likely to improve across a wider swath of markets. ... market and has become a global powerhouse in electric vehicles.",
+    "flat_time_ms": 146.023,
+    "graph_time_ms": 5.095,
+    "flat_estimated_tokens": 194,
+    "graph_estimated_tokens": 132
+  },
+  {
+    "question": "Electric vehicle adoption across US cities",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- Evaluating electric vehicle market growth across U.S. cities ... (https://theicct.org/publication/evaluating-electric-vehicle-market-growth-across-u-s-cities/)\n- Electric vehicle trends | Deloitte Insights (https://www2.deloitte.com/us/en/insights/focus/future-of-mobility/electric-vehicle-trends-2030.html)\n- How Innovative Is China in the Electric Vehicle and Battery Industries? (https://itif.org/publications/2024/07/29/how-innovative-is-china-in-the-electric-vehicle-and-battery-industries/)\n- When does reinventing the wheel make perfect sense? | EY - Global (https://www.ey.com/en_ee/insights/energy-resources/when-does-reinventing-the-wheel-make-perfect-sense)\n- What Are Tesla's (TSLA) Main Competitors? (https://www.investopedia.com/ask/answers/120314/who-are-teslas-tsla-main-competitors.asp)",
+    "graph_rag": "Tài liệu: Evaluating electric vehicle market growth across U.S. cities ...\nLink: https://theicct.org/publication/evaluating-electric-vehicle-market-growth-across-u-s-cities/\nQuery: US electric vehicle sector sentiment analysis\nSnippet: Sep 14, 2021 ... This study, an update of our previous analysis of state, local, and utility company actions to promote electric vehicles, shows the states and ...",
+    "flat_time_ms": 146.652,
+    "graph_time_ms": 4.774,
+    "flat_estimated_tokens": 222,
+    "graph_estimated_tokens": 110
+  },
+  {
+    "question": "EV charging infrastructure and market growth",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- EVO Report 2024 | BloombergNEF | Bloomberg Finance LP (https://about.bnef.com/electric-vehicle-outlook/)\n- VinFast Reports Unaudited Third Quarter 2024 Financial Results (https://www.prnewswire.com/news-releases/vinfast-reports-unaudited-third-quarter-2024-financial-results-302316608.html)\n- Trends in the electric vehicle industry – Global EV Outlook 2024 ... (https://www.iea.org/reports/global-ev-outlook-2024/trends-in-the-electric-vehicle-industry)\n- Electric vehicles - IEA (https://www.iea.org/energy-system/transport/electric-vehicles)\n- Charging Forward: Exploring Opportunities in Electric Vehicle ... (https://kraneshares.com/charging-forward-exploring-opportunities-in-electric-vehicle-stocks-amidst-market-fluctuations/)",
+    "graph_rag": "Tài liệu: US electric vehicle charging market growth: PwC\nLink: https://www.pwc.com/us/en/industries/industrial-products/library/electric-vehicle-charging-market-growth.html\nQuery: Region-specific sentiment analysis of US electric vehicle industry\nSnippet: According to a PwC analysis, the EV charging market could — and will need to ... Consumer sentiment surrounding EVs seems to be at a tipping point as well.",
+    "flat_time_ms": 146.909,
+    "graph_time_ms": 4.654,
+    "flat_estimated_tokens": 205,
+    "graph_estimated_tokens": 114
+  },
+  {
+    "question": "Battery electric vehicle competition in the US",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- Polestar releases third quarter 2023 financial results | Polestar (https://investors.polestar.com/news-releases/news-release-details/polestar-releases-third-quarter-2023-financial-results)\n- VinFast Reports Unaudited Third Quarter 2024 Financial Results (https://www.prnewswire.com/news-releases/vinfast-reports-unaudited-third-quarter-2024-financial-results-302316608.html)\n- Trends in the electric vehicle industry – Global EV Outlook 2024 ... (https://www.iea.org/reports/global-ev-outlook-2024/trends-in-the-electric-vehicle-industry)\n- Full Year Results and Annual Report 2023 | Mercedes-Benz Group ... (https://group.mercedes-benz.com/investors/reports-news/annual-reports/2023/)\n- Nikola Corporation Reports First Quarter 2023 Results (https://www.nikolamotor.com/nikola-corporation-reports-first-quarter-2023-results)",
+    "graph_rag": "Các tài liệu liên quan đến 'battery':\n- EVO Report 2024 | BloombergNEF | Bloomberg Finance LP (https://about.bnef.com/electric-vehicle-outlook/)\n- Trump Reverses Course on Electric Vehicles, Market Sentiment ... (https://www.businesskorea.co.kr/news/articleView.html?idxno=234100)\n- Battery trends 2022: an industry view on the development of the ... (https://www.acc-emotion.com/stories/battery-trends-2022-industry-view-development-electric-vehicles-market-infographic)\n- U.S. auto dealers report weak market sentiment amid economic ... (https://www.cbtnews.com/u-s-auto-dealers-report-weak-market-sentiment-amid-economic-political-challenges/)\n- Why Rising Anti EV Sentiment Risks the Auto Industry's Future (https://www.motortrend.com/features/anti-ev-sentiment-risks-future-american-interests/)",
+    "flat_time_ms": 147.319,
+    "graph_time_ms": 4.541,
+    "flat_estimated_tokens": 228,
+    "graph_estimated_tokens": 212
+  },
+  {
+    "question": "China EV companies entering offshore markets",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- US-China Relations in the Biden-Era: A Timeline - China Briefing ... (https://www.china-briefing.com/news/us-china-relations-in-the-biden-era-a-timeline/)\n- How Innovative Is China in the Electric Vehicle and Battery Industries? (https://itif.org/publications/2024/07/29/how-innovative-is-china-in-the-electric-vehicle-and-battery-industries/)\n- What Are Tesla's (TSLA) Main Competitors? (https://www.investopedia.com/ask/answers/120314/who-are-teslas-tsla-main-competitors.asp)\n- How did China come to dominate the world of electric cars? | MIT ... (https://www.technologyreview.com/2023/02/21/1068880/how-did-china-dominate-electric-cars-policy/)\n- China's Electric Vehicle Industry's Internationalization (https://www.csis.org/analysis/chinas-electric-vehicle-industrys-internationalization)",
+    "graph_rag": "Tài liệu: China's EV sector to test offshore markets after Zeekr's strong US IPO\nLink: https://www.ft.com/content/c738e26c-ce5b-409c-86b2-39336f893ddc\nQuery: Investor sentiment towards electric vehicle sector in the US\nSnippet: May 11, 2024 ... ... US by a Chinese company since 2021. In a sign of improving investor sentiment towards Chinese-linked stocks, the Hangzhou-based premium car ...",
+    "flat_time_ms": 147.989,
+    "graph_time_ms": 5.29,
+    "flat_estimated_tokens": 220,
+    "graph_estimated_tokens": 109
+  },
+  {
+    "question": "Mercedes-Benz electric vehicle annual results",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- Full Year Results and Annual Report 2023 | Mercedes-Benz Group ... (https://group.mercedes-benz.com/investors/reports-news/annual-reports/2023/)\n- How Innovative Is China in the Electric Vehicle and Battery Industries? (https://itif.org/publications/2024/07/29/how-innovative-is-china-in-the-electric-vehicle-and-battery-industries/)\n- How Innovative Is China in the Electric Vehicle and Battery ... (https://itif.org/publications/2024/07/29/how-innovative-is-china-in-the-electric-vehicle-and-battery-industries/)\n- NVIDIA Announces Financial Results for First Quarter Fiscal 2025 ... (https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025)\n- Polestar releases third quarter 2023 financial results | Polestar (https://investors.polestar.com/news-releases/news-release-details/polestar-releases-third-quarter-2023-financial-results)",
+    "graph_rag": "Tài liệu: Full Year Results and Annual Report 2023 | Mercedes-Benz Group ...\nLink: https://group.mercedes-benz.com/investors/reports-news/annual-reports/2023/\nQuery: Financial performance of US electric vehicle companies\nSnippet: Feb 22, 2024 ... ... electric and digital innovations, while scaling electric vehicles and delivering solid financial results. ... automotive companies. With ...",
+    "flat_time_ms": 147.204,
+    "graph_time_ms": 4.836,
+    "flat_estimated_tokens": 242,
+    "graph_estimated_tokens": 109
+  },
+  {
+    "question": "NVIDIA automotive financial results electric vehicles",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- NVIDIA Announces Financial Results for First Quarter Fiscal 2025 ... (https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025)\n- Polestar releases third quarter 2023 financial results | Polestar (https://investors.polestar.com/news-releases/news-release-details/polestar-releases-third-quarter-2023-financial-results)\n- VinFast Reports Unaudited Third Quarter 2024 Financial Results (https://www.prnewswire.com/news-releases/vinfast-reports-unaudited-third-quarter-2024-financial-results-302316608.html)\n- Full Year Results and Annual Report 2023 | Mercedes-Benz Group ... (https://group.mercedes-benz.com/investors/reports-news/annual-reports/2023/)\n- REE Automotive Announces Fourth Quarter 2021 Financial Results ... (https://ree.auto/press-release/ree-automotive-announces-fourth-quarter-2021-financial-results/)",
+    "graph_rag": "Tài liệu: NVIDIA Announces Financial Results for First Quarter Fiscal 2025 ...\nLink: https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025\nQuery: Financial performance of US electric vehicle companies\nSnippet: May 22, 2024 ... Revealed U.S. and China electric vehicle makers Lucid and IM Motors ... company's historical financial performance. The presentation of ...",
+    "flat_time_ms": 148.8,
+    "graph_time_ms": 4.577,
+    "flat_estimated_tokens": 239,
+    "graph_estimated_tokens": 116
+  },
+  {
+    "question": "US-China tensions electric vehicle sector",
+    "flat_rag": "Flat RAG trả lời dựa trên các tài liệu:\n- Trends in the electric vehicle industry – Global EV Outlook 2024 ... (https://www.iea.org/reports/global-ev-outlook-2024/trends-in-the-electric-vehicle-industry)\n- US-China tensions: are EVs next in the firing line? - Economist ... (https://www.eiu.com/n/us-china-tensions-are-evs-next-in-the-firing-line/)\n- Charging Forward: Exploring Opportunities in Electric Vehicle ... (https://kraneshares.com/charging-forward-exploring-opportunities-in-electric-vehicle-stocks-amidst-market-fluctuations/)\n- US-China Relations in the Biden-Era: A Timeline - China Briefing ... (https://www.china-briefing.com/news/us-china-relations-in-the-biden-era-a-timeline/)\n- How Innovative Is China in the Electric Vehicle and Battery Industries? (https://itif.org/publications/2024/07/29/how-innovative-is-china-in-the-electric-vehicle-and-battery-industries/)",
+    "graph_rag": "Tài liệu: US-China tensions: are EVs next in the firing line? - Economist ...\nLink: https://www.eiu.com/n/us-china-tensions-are-evs-next-in-the-firing-line/\nQuery: Investor sentiment towards electric vehicle sector in the US\nSnippet: Jul 7, 2023 ... China's increasing global dominance in electric vehicles (EVs) will put this industry squarely in the cross-hairs of US policy action.",
+    "flat_time_ms": 147.313,
+    "graph_time_ms": 4.684,
+    "flat_estimated_tokens": 232,
+    "graph_estimated_tokens": 106
+  }
+]
